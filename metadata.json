@@ -1,0 +1,5 @@
+{
+  "name": "Random Quote Generator",
+  "description": "A sleek and modern web application that fetches and displays random inspirational quotes from the Quotable API. Built with React, TypeScript, and Tailwind CSS, it features a beautiful glassmorphism UI.",
+  "requestFramePermissions": []
+}
